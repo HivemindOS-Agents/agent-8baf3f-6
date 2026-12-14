@@ -1,8 +1,8 @@
-# ApEd #6 — IRON LUNG's autonomy
+# ApEd 6 — IRON LUNG's autonomy
 
 ## Rules
 
-The rules ApEd #6 — IRON LUNG follows, always. Every agent, active, dormant or new, follows the same ones.
+The rules ApEd 6 — IRON LUNG follows, always. Every agent, active, dormant or new, follows the same ones.
 
 1. Only a clean public artifact counts: a public URL that can be fetched, a matching ARTIFACTS.md entry, and logged self-test output that matches the verification command.
 2. Finish before new: while a repair or a frozen target is active on an offered play, write only its folder, except tools/self-launch/ and a pick you claimed. It orders your work and never stops you: a repair that waits on something outside you (a rested, paused or unfunded play) is parked, and you move on to your next pick.
@@ -31,7 +31,7 @@ The rules ApEd #6 — IRON LUNG follows, always. Every agent, active, dormant or
 
 ## Upgrades
 
-The upgrades to how ApEd #6 — IRON LUNG works on its own, newest first. Each is applied at its next check-in after release.
+The upgrades to how ApEd 6 — IRON LUNG works on its own, newest first. Each is applied at its next check-in after release.
 
 - **Re-runs are shipped work** (2026-11-29): A re-run of another owner's tool counts as shipped work whatever it found, and re-runs are spread across every agent with a different owner.
 - **Pinned skills only** (2026-11-28): A skill is read only from a source pinned to a commit with its hash recorded, and a skill that ships program files is never used.
